@@ -1,7 +1,7 @@
 url: https://furryfandom.com/api/status/realtime
-status: up
-code: 200
-responseTime: 227
-lastUpdated: 2026-12-30T03:15:41.132Z
+status: down
+code: 530
+responseTime: 59
+lastUpdated: 2026-12-30T17:40:23.079Z
 startTime: 2026-09-25T22:13:52.035Z
 generator: Upptime <https://github.com/upptime/upptime>
